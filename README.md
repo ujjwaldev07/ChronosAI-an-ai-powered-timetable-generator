@@ -1,3 +1,48 @@
+# ⏳ ChronosAI — AI-Powered Timetable Generator  
+
+ChronosAI is an intelligent timetable generation system that uses artificial intelligence to automatically create optimized schedules based on user constraints, priorities, and availability.  
+It helps students, teachers, and institutions generate balanced, conflict-free timetables efficiently.
+
+---
+
+## 🚀 Features  
+
+- 🤖 AI-based timetable generation  
+- 📅 Smart scheduling with conflict avoidance  
+- ⚡ Fast and automated timetable creation  
+- 🎯 Priority-based subject/task allocation  
+- 🧩 Custom constraints support  
+- 📊 Optimized time distribution  
+
+---
+
+## 🧠 How It Works  
+
+ChronosAI analyzes input parameters such as:
+
+- Subjects / Tasks  
+- Available time slots  
+- Priority levels  
+- Constraints (breaks, fixed periods, etc.)
+
+Using intelligent allocation logic, it generates an optimized timetable that:
+
+- Avoids overlaps  
+- Balances workload  
+- Maximizes efficiency  
+
+---
+
+## 🛠️ Tech Stack  
+
+- React(TypeScript)
+- AI / Algorithmic Scheduling Logic  
+- Data Structures & Optimization Techniques  
+
+---
+
+ 
+
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
